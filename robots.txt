@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waraikyouiku.github.io/sitemap.xml
