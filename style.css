@@ -107,6 +107,15 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .form-result:empty, .botcheck { display: none; }
 .sns-title { margin-top: 2.5rem; }
 .contact-links.sns { margin: 1rem 0 0; }
+.page-head { background: var(--sun); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.page-head h1 { font-size: clamp(1.9rem, 4.4vw, 3.2rem); margin: .75rem 0; }
+.prose { max-width: calc(46rem + var(--pad) * 2); padding: clamp(3rem, 6vw, 5rem) var(--pad); }
+.prose h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: 3rem 0 1rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { margin-top: 1.75rem; }
+.prose p { margin-bottom: 1.25rem; }
+.prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
+.services article p + p { margin-top: .5rem; }
 footer { background: var(--ink); color: var(--white); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2rem var(--pad); }
 footer :focus-visible { outline-color: var(--sun); }
 
