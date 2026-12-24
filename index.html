@@ -145,7 +145,7 @@
   <section id="flow" class="tint">
     <h2>ご依頼の流れ</h2>
     <ol class="steps">
-      <li><h3>お問い合わせ</h3><p>メールでご連絡ください。</p></li>
+      <li><h3>お問い合わせ</h3><p>フォームかメールでご連絡ください。</p></li>
       <li><h3>お打ち合わせ</h3><p>対象や人数、時期、ご予算を伺います。</p></li>
       <li><h3>ご提案・お見積もり</h3><p>内容と金額をご確認いただきます。</p></li>
       <li><h3>当日</h3><p>講師のピン芸人かけるが伺います。</p></li>
@@ -163,11 +163,38 @@
 
   <section id="contact" class="contact">
     <h2>お気軽にご相談ください</h2>
-    <p>対象（学年など）、人数、場所、ご希望の時期を添えていただくとスムーズです。</p>
-    <div class="contact-links">
-      <a class="button" href="mailto:waraikyouiku@gmail.com">メールで相談する</a>
-    </div>
-    <p>ボタンが開かない場合は、<strong>waraikyouiku@gmail.com</strong> までお送りください。</p>
+    <p>下のフォームにご記入のうえ、「送信する」を押してください。「必須」以外は、わかるところだけで大丈夫です。</p>
+    <form id="contact-form" class="contact-form">
+      <div class="fields">
+        <label>お名前<span class="required">必須</span><input name="name" required autocomplete="name"></label>
+        <label>メールアドレス<span class="required">必須</span><input name="email" required type="email" autocomplete="email"></label>
+        <label>学校名・会社名など<input name="学校名・会社名など" autocomplete="organization"></label>
+        <label>電話番号<input name="電話番号" type="tel" autocomplete="tel"></label>
+      </div>
+      <fieldset>
+        <legend>希望の内容（いくつでも）</legend>
+        <div class="choices">
+          <label><input type="checkbox" name="希望の内容" value="漫才教育">漫才教育</label>
+          <label><input type="checkbox" name="希望の内容" value="落語教育">落語教育</label>
+          <label><input type="checkbox" name="希望の内容" value="落語芸術鑑賞">落語芸術鑑賞</label>
+          <label><input type="checkbox" name="希望の内容" value="芸人流プレゼン">芸人流プレゼン</label>
+          <label><input type="checkbox" name="希望の内容" value="相談して決めたい">相談して決めたい</label>
+        </div>
+      </fieldset>
+      <div class="fields">
+        <label>対象・人数<input name="対象・人数" placeholder="例：小学5年生 80人"></label>
+        <label>希望の時期<input name="希望の時期" placeholder="例：6月ごろの平日午前、未定"></label>
+        <label>開催場所<input name="開催場所" placeholder="例：大阪市内の小学校"></label>
+        <label>ご予算（税込・交通費込み）<input name="ご予算（税込・交通費込み）" placeholder="例：上限〇万円、未定"></label>
+      </div>
+      <label>ご相談内容<span class="required">必須</span><textarea name="message" rows="6" required></textarea></label>
+      <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="privacy">ご記入の内容は、ご相談への対応のために使います。送信には外部サービス「Web3Forms」を利用しており、内容は同サービス（海外）にも保存されます。</p>
+      <button class="button" type="submit">送信する</button>
+      <p id="form-result" class="form-result" role="status"></p>
+      <noscript><p>このフォームにはJavaScriptが必要です。下のメールアドレスからご連絡ください。</p></noscript>
+    </form>
+    <p>メールで送りたい方は、<a href="mailto:waraikyouiku@gmail.com?subject=%E3%80%90%E3%81%94%E7%9B%B8%E8%AB%87%E3%80%91%E7%AC%91%E3%81%84%E6%95%99%E8%82%B2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;body=%E2%80%BB%E6%9C%AA%E5%AE%9A%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%AF%E3%80%8C%E6%9C%AA%E5%AE%9A%E3%80%8D%E3%81%A7%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%A7%E3%81%99%E3%80%82%0D%0A%0D%0A%E2%96%A0%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%88%E3%81%B5%E3%82%8A%E3%81%8C%E3%81%AA%EF%BC%89%EF%BC%9A%0D%0A%E2%96%A0%E5%AD%A6%E6%A0%A1%E5%90%8D%E3%83%BB%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%9A%0D%0A%E2%96%A0%E5%BD%B9%E8%81%B7%E3%83%BB%E3%81%94%E6%8B%85%E5%BD%93%EF%BC%9A%0D%0A%E2%96%A0%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A%0D%0A%E2%96%A0%E5%B8%8C%E6%9C%9B%E3%81%AE%E5%86%85%E5%AE%B9%EF%BC%88%E6%BC%AB%E6%89%8D%EF%BC%8F%E8%90%BD%E8%AA%9E%EF%BC%8F%E8%8A%B8%E8%A1%93%E9%91%91%E8%B3%9E%EF%BC%8F%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%EF%BC%89%EF%BC%9A%0D%0A%E2%96%A0%E5%AF%BE%E8%B1%A1%EF%BC%88%E5%AD%A6%E5%B9%B4%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0D%0A%E2%96%A0%E4%BA%BA%E6%95%B0%EF%BC%9A%0D%0A%E2%96%A0%E5%B8%8C%E6%9C%9B%E6%97%A5%E6%99%82%EF%BC%88%E7%AC%AC2%E5%B8%8C%E6%9C%9B%E3%81%BE%E3%81%A7%EF%BC%89%EF%BC%9A%0D%0A%E2%96%A0%E9%96%8B%E5%82%AC%E5%A0%B4%E6%89%80%EF%BC%9A%0D%0A%E2%96%A0%E3%81%94%E4%BA%88%E7%AE%97%EF%BC%88%E7%A8%8E%E8%BE%BC%E3%83%BB%E4%BA%A4%E9%80%9A%E8%B2%BB%E8%BE%BC%E3%81%BF%EF%BC%89%EF%BC%9A%0D%0A%E2%96%A0%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A">waraikyouiku@gmail.com</a> までご連絡ください。</p>
     <h3 class="sns-title">公式SNS</h3>
     <div class="contact-links sns">
       <a class="button light" href="https://x.com/legendzkakeru" target="_blank" rel="noopener">公式X</a>
@@ -181,5 +208,6 @@
   <p>© 笑い教育</p>
   <a href="#top">ページの先頭へ</a>
 </footer>
+<script src="form.js"></script>
 </body>
 </html>

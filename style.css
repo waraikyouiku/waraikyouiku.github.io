@@ -87,6 +87,24 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .contact { background: var(--sun); }
 .contact h2 { margin-bottom: 1rem; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2rem 0 1rem; }
+.contact-form { max-width: 52rem; margin: 2rem 0; padding: clamp(1.25rem, 4vw, 2.5rem); background: var(--white); border-radius: 1.5rem; display: grid; gap: 1.5rem; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.contact-form label, .contact-form legend { font-weight: 700; }
+.contact-form input:not([type="checkbox"]), .contact-form textarea {
+  display: block; width: 100%; margin-top: .4rem; padding: .7rem .9rem;
+  font: inherit; font-weight: 500; color: inherit; background: var(--white); border: 2px solid #6b8296; border-radius: .6rem;
+}
+.contact-form ::placeholder { color: #5b7084; opacity: 1; }
+.contact-form fieldset { border: 0; padding: 0; min-width: 0; }
+.choices { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .4rem; }
+.choices label { font-weight: 500; }
+.choices input { width: 1.2rem; height: 1.2rem; margin-right: .5rem; vertical-align: -.15em; accent-color: var(--coral); }
+.required { margin-left: .6em; padding: .1rem .5rem; font-size: .8rem; color: var(--white); background: var(--coral); border-radius: .3rem; }
+.privacy { font-size: .9rem; }
+.contact-form button { justify-self: start; border: 0; font-family: inherit; font-size: 1.1rem; cursor: pointer; }
+.contact-form button:disabled { opacity: .6; cursor: default; }
+.form-result { font-weight: 700; }
+.form-result:empty, .botcheck { display: none; }
 .sns-title { margin-top: 2.5rem; }
 .contact-links.sns { margin: 1rem 0 0; }
 footer { background: var(--ink); color: var(--white); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2rem var(--pad); }
@@ -94,7 +112,7 @@ footer :focus-visible { outline-color: var(--sun); }
 
 @media (max-width: 860px) {
   nav { display: none; }
-  .hero, .about, .services { grid-template-columns: 1fr; }
+  .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .works li { grid-template-columns: 1fr; gap: .25rem; }
 }
