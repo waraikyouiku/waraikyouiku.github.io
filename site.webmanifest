@@ -1,0 +1,7 @@
+{
+  "name": "笑い教育 ピン芸人かける",
+  "short_name": "笑い教育",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [{ "src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}
