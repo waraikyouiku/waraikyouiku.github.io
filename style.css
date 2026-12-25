@@ -1,6 +1,6 @@
 :root {
   --ink: #17324d;
-  --sun: #ffd447;
+  --sun: #ffd447; --pink: #f58fb0;
   --sky: #e3f3fb;
   --coral: #c93a2b;
   --white: #fff;
@@ -62,9 +62,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
-.themes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2.5rem; }
-.themes-title { font-size: 1.5rem; margin: 3.5rem 0 1.5rem; }
-.themes dt { font-size: 1.25rem; font-weight: 900; }
+.services .theme { border-top-color: var(--pink); }
 .tint { background: var(--sky); }
 .steps { list-style: none; padding: 0; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 .steps li { counter-increment: s; }
@@ -141,7 +139,6 @@ footer { background: var(--ink); color: var(--white); display: flex; flex-wrap: 
 footer :focus-visible { outline-color: var(--sun); }
 
 @media (max-width: 860px) {
-  .themes { grid-template-columns: 1fr; }
   nav { display: none; }
   .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
