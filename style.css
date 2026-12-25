@@ -63,6 +63,8 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 .with-snap { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.25rem; }
 .snap { flex: none; width: clamp(9rem, 24vw, 19rem); height: auto; margin-bottom: 1.5rem; border: 5px solid var(--white); border-radius: 1rem; box-shadow: 0 3px 12px rgb(23 50 77 / .18); transform: rotate(3deg); }
 .works .snap, .contact .snap { transform: rotate(-3deg); }
+.works-page .with-snap { align-items: flex-end; margin-top: 3.5rem; }
+.works-page .with-snap h2 { margin-top: 0; }
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
 .services .theme { border-top-color: var(--pink); }
