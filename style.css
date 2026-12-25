@@ -127,6 +127,15 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services article p + p { margin-top: .5rem; }
 .examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.japan-area { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.japan { margin: 0; }
+.japan svg { display: block; width: 100%; height: auto; }
+.japan path { fill: var(--white); stroke: #7d95a8; stroke-width: .8; stroke-linejoin: round; }
+.japan path.went { fill: var(--coral); stroke: var(--white); }
+.japan path.inset { fill: none; }
+.japan figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; margin-top: 1rem; }
+.japan figcaption span::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .5em; vertical-align: -.1em; background: var(--white); border: 1px solid #7d95a8; border-radius: .2em; }
+.japan figcaption .went::before { background: var(--coral); border-color: var(--coral); }
 .examples + p { margin-top: 1.25rem; }
 .prose dl + img { margin-top: 2.5rem; }
 .prose ul + p { margin-top: 1.25rem; }
@@ -144,6 +153,7 @@ footer :focus-visible { outline-color: var(--sun); }
 @media (max-width: 860px) {
   nav { display: none; }
   .photos { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .japan-area { grid-template-columns: 1fr; }
   .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .works li { grid-template-columns: 1fr; gap: .25rem; }
