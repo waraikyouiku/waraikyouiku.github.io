@@ -126,6 +126,7 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services article p + p { margin-top: .5rem; }
 .examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.examples + p { margin-top: 1.25rem; }
 .timeline { padding-left: 1.6em; margin-bottom: 1.25rem; }
 .timeline li::marker { font-weight: 900; color: var(--coral); }
 .prose .timeline h3 { margin-top: 1rem; }
