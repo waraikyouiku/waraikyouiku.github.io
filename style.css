@@ -80,6 +80,8 @@ dt { font-weight: 700; }
 .numbers strong { font-size: clamp(3.5rem, 9vw, 6.5rem); font-weight: 900; margin: 0 .08em; }
 .lead { font-size: 1.1rem; margin: -1rem 0 2.5rem; }
 .when { font-weight: 700; }
+.works h4 { font-size: 1.1rem; font-weight: 900; line-height: 1.4; margin-bottom: .25rem; }
+.table-title { margin-top: 3.5rem; }
 .faq { max-width: 50rem; }
 details { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; padding: 1.1rem 0; }
