@@ -1,6 +1,6 @@
 :root {
   --ink: #17324d;
-  --sun: #ffd447; --pink: #f58fb0;
+  --sun: #ffd447; --pink: #f58fb0; --pink-soft: #fab9cd;
   --sky: #e3f3fb;
   --coral: #c93a2b;
   --white: #fff;
@@ -60,8 +60,9 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 .motto { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 900; line-height: 1.5; }
 .about p { margin-bottom: 1.25rem; }
 
-.photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 3rem; }
-.photos img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
+.with-snap { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.25rem; }
+.snap { flex: none; width: clamp(6.5rem, 15vw, 11.5rem); height: auto; margin-bottom: 1.5rem; border: 5px solid var(--white); border-radius: 1rem; box-shadow: 0 3px 12px rgb(23 50 77 / .18); transform: rotate(3deg); }
+.works .snap, .contact .snap { transform: rotate(-3deg); }
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
 .services .theme { border-top-color: var(--pink); }
@@ -127,15 +128,15 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services article p + p { margin-top: .5rem; }
 .examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
-.japan-area { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.japan-area { display: grid; grid-template-columns: 1fr 20rem; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
 .japan { margin: 0; }
-.japan svg { display: block; width: 100%; height: auto; }
-.japan path { fill: var(--white); stroke: #7d95a8; stroke-width: .8; stroke-linejoin: round; }
-.japan path.went { fill: var(--coral); stroke: var(--white); }
+.japan svg { display: block; width: 100%; max-width: 20rem; height: auto; margin: 0 auto; }
+.japan path { fill: var(--white); stroke: #9fb3c2; stroke-width: 1; stroke-linejoin: round; }
+.japan path.went { fill: var(--pink-soft); stroke: var(--white); }
 .japan path.inset { fill: none; }
-.japan figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; margin-top: 1rem; }
+.japan figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin-top: .75rem; font-size: .9rem; }
 .japan figcaption span::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .5em; vertical-align: -.1em; background: var(--white); border: 1px solid #7d95a8; border-radius: .2em; }
-.japan figcaption .went::before { background: var(--coral); border-color: var(--coral); }
+.japan figcaption .went::before { background: var(--pink-soft); border-color: var(--pink-soft); }
 .examples + p { margin-top: 1.25rem; }
 .prose dl + img { margin-top: 2.5rem; }
 .prose ul + p { margin-top: 1.25rem; }
@@ -152,7 +153,6 @@ footer :focus-visible { outline-color: var(--sun); }
 
 @media (max-width: 860px) {
   nav { display: none; }
-  .photos { grid-template-columns: 1fr 1fr; gap: .75rem; }
   .japan-area { grid-template-columns: 1fr; }
   .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
