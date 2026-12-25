@@ -61,7 +61,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 .about p { margin-bottom: 1.25rem; }
 
 .with-snap { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.25rem; }
-.snap { flex: none; width: clamp(6.5rem, 15vw, 11.5rem); height: auto; margin-bottom: 1.5rem; border: 5px solid var(--white); border-radius: 1rem; box-shadow: 0 3px 12px rgb(23 50 77 / .18); transform: rotate(3deg); }
+.snap { flex: none; width: clamp(9rem, 24vw, 19rem); height: auto; margin-bottom: 1.5rem; border: 5px solid var(--white); border-radius: 1rem; box-shadow: 0 3px 12px rgb(23 50 77 / .18); transform: rotate(3deg); }
 .works .snap, .contact .snap { transform: rotate(-3deg); }
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
@@ -128,9 +128,9 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services article p + p { margin-top: .5rem; }
 .examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
-.japan-area { display: grid; grid-template-columns: 1fr 20rem; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.japan-area { display: grid; grid-template-columns: 1fr minmax(0, 36rem); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
 .japan { margin: 0; }
-.japan svg { display: block; width: 100%; max-width: 20rem; height: auto; margin: 0 auto; }
+.japan svg { display: block; width: 100%; max-width: 36rem; height: auto; margin: 0 auto; }
 .japan path { fill: var(--white); stroke: #9fb3c2; stroke-width: 1; stroke-linejoin: round; }
 .japan path.went { fill: var(--pink-soft); stroke: var(--white); }
 .japan path.inset { fill: none; }
@@ -153,7 +153,8 @@ footer :focus-visible { outline-color: var(--sun); }
 
 @media (max-width: 860px) {
   nav { display: none; }
-  .japan-area { grid-template-columns: 1fr; }
+  .japan-area { grid-template-columns: minmax(0, 1fr); }
+  .japan { margin-inline: calc(var(--pad) * -1 + .25rem); }
   .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .works li { grid-template-columns: 1fr; gap: .25rem; }
