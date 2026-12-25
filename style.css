@@ -54,7 +54,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
   background: var(--ink); color: var(--white); font-weight: 700; border-radius: 1.5rem 1.5rem 1.5rem 0;
 }
 .logo span { font-size: .85rem; font-weight: 700; margin-left: .75em; display: inline-block; }
-.targets { margin-top: 2.5rem; }
+.targets { text-align: center; margin-top: 2.5rem; }
 .targets strong { margin-right: 1em; }
 .about img { max-width: 24rem; }
 .motto { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 900; line-height: 1.5; }
