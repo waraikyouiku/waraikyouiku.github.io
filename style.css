@@ -60,6 +60,8 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 .motto { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 900; line-height: 1.5; }
 .about p { margin-bottom: 1.25rem; }
 
+.photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 3rem; }
+.photos img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
 .services .theme { border-top-color: var(--pink); }
@@ -126,6 +128,7 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .services article p + p { margin-top: .5rem; }
 .examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
 .examples + p { margin-top: 1.25rem; }
+.prose dl + img { margin-top: 2.5rem; }
 .prose ul + p { margin-top: 1.25rem; }
 .voices { list-style: none; margin: .9rem 0 1.25rem; padding: 0; display: grid; gap: .75rem; }
 .voices li { margin: 0; padding: .9rem 1.1rem; background: #fff6d6; border-radius: .75rem; }
@@ -140,6 +143,7 @@ footer :focus-visible { outline-color: var(--sun); }
 
 @media (max-width: 860px) {
   nav { display: none; }
+  .photos { grid-template-columns: 1fr 1fr; gap: .75rem; }
   .hero, .about, .services, .fields { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .works li { grid-template-columns: 1fr; gap: .25rem; }
