@@ -124,6 +124,11 @@ details p { padding: 0 0 1.25rem 1.2rem; }
 .prose p { margin-bottom: 1.25rem; }
 .prose img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
 .services article p + p { margin-top: .5rem; }
+.examples > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.timeline { padding-left: 1.6em; margin-bottom: 1.25rem; }
+.timeline li::marker { font-weight: 900; color: var(--coral); }
+.prose .timeline h3 { margin-top: 1rem; }
+.prose .timeline p { margin-bottom: .5rem; }
 footer { background: var(--ink); color: var(--white); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2rem var(--pad); }
 footer :focus-visible { outline-color: var(--sun); }
 
@@ -134,5 +139,5 @@ footer :focus-visible { outline-color: var(--sun); }
   .steps { grid-template-columns: 1fr 1fr; }
   .works li { grid-template-columns: 1fr; gap: .25rem; }
 }
-@media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .examples > div { grid-template-columns: 1fr; gap: 0; } .steps { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
