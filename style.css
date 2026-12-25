@@ -62,7 +62,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
 
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .services article { border-top: 6px solid var(--sun); padding-top: 1.25rem; }
-.themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2.5rem; margin-bottom: 3rem; }
+.themes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2.5rem; margin-bottom: 3rem; }
 .themes dt { font-size: 1.25rem; font-weight: 900; }
 .tint { background: var(--sky); }
 .steps { list-style: none; padding: 0; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
