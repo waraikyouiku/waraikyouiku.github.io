@@ -187,6 +187,11 @@ details a { display: inline-block; margin-top: .5rem; font-weight: 700; }
 .works .kansou li::after { content: ""; position: absolute; left: 2rem; bottom: -.7rem; border: .7rem solid transparent; border-bottom: 0; border-top-color: var(--white); }
 .works .kansou h3 { font-size: 1.05rem; color: var(--coral); margin-bottom: .5rem; }
 .works .kansou p { margin: 0; }
+.kansou-jump { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1rem; }
+.kansou-jump a { display: inline-block; padding: .4rem 1.1rem; font-weight: 700; text-decoration: none; background: var(--white); border-radius: 2rem; }
+.kansou-page h2 { scroll-margin-top: 5rem; }
+.kansou-lead a { margin-left: .5em; font-weight: 700; }
+.kansou-lead a::after { content: " →"; }
 .kansou-note { margin-top: 1.5rem; font-size: .9rem; }
 .works-page h3.parents-title { font-size: 1.25rem; margin: 2.5rem 0 .5rem; }
 .works .voices.parents { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: .9rem; margin: 1rem 0 0; }
