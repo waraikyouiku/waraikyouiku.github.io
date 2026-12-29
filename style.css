@@ -173,6 +173,24 @@ details a { display: inline-block; margin-top: .5rem; font-weight: 700; }
 .voices li { margin: 0; padding: .9rem 1.1rem; background: #fff6d6; border-radius: .75rem; }
 .voices li::before { content: "「"; }
 .voices li::after { content: "」"; }
+.voice { position: relative; margin: 1.75rem 0 2.5rem; padding: 1.1rem 1.3rem 1rem 3.1rem; background: #fff6d6; border-radius: 1.25rem; }
+.voice::before { content: "「"; position: absolute; left: .85rem; top: .55rem; font-size: 2.2rem; font-weight: 900; line-height: 1; color: var(--coral); }
+.voice::after { content: ""; position: absolute; left: 2.25rem; bottom: -.7rem; border: .7rem solid transparent; border-bottom: 0; border-top-color: #fff6d6; }
+.prose .voice p { margin: 0; font-weight: 700; }
+.voice cite { display: block; margin-top: .45rem; font-size: .85rem; font-style: normal; color: #4d6478; }
+.voice + .voice { margin-top: -.75rem; }
+.voice-more { font-weight: 700; }
+.voice-more a::after { content: " →"; }
+.kansou-lead { max-width: 46rem; }
+.works .kansou { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.75rem 1.25rem; margin: 1.5rem 0 1rem; }
+.works .kansou li { position: relative; display: block; padding: 1.25rem 1.35rem 1.1rem; background: var(--white); border: 0; border-radius: 1.25rem; box-shadow: 0 2px 10px rgb(23 50 77 / .08); }
+.works .kansou li::after { content: ""; position: absolute; left: 2rem; bottom: -.7rem; border: .7rem solid transparent; border-bottom: 0; border-top-color: var(--white); }
+.works .kansou h3 { font-size: 1.05rem; color: var(--coral); margin-bottom: .5rem; }
+.works .kansou p { margin: 0; }
+.kansou-note { margin-top: 1.5rem; font-size: .9rem; }
+.works-page h3.parents-title { font-size: 1.25rem; margin: 2.5rem 0 .5rem; }
+.works .voices.parents { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: .9rem; margin: 1rem 0 0; }
+.works .voices.parents li { display: block; padding: .9rem 1.1rem; background: #fff6d6; border: 0; border-radius: .75rem; }
 .timeline { padding-left: 1.6em; margin-bottom: 1.25rem; }
 .timeline li::marker { font-weight: 900; color: var(--coral); }
 .prose .timeline h3 { margin-top: 1rem; }
