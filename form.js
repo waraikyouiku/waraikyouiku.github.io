@@ -5,6 +5,14 @@ const form = document.getElementById('contact-form');
 const button = form.querySelector('button');
 const result = document.getElementById('form-result');
 
+// 授業ページの「この内容で相談する」から来たとき、希望の内容に先にチェックを入れる
+const topic = new URLSearchParams(location.search).get('topic');
+if (topic) {
+  form.querySelectorAll('input[name="希望の内容"]').forEach((box) => {
+    if (box.value === topic) box.checked = true;
+  });
+}
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
   if (button.disabled) return;
