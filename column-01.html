@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コラム1本目 確認用</title>
+<meta name="claude:search" content="笑い教育のホームページに載せるコラムページの確認用。授業前と後のアンケート結果のグラフを入れた読みもので、見出しを罫線ではさみ、1行1文で読めるように組んでいる。">
+<meta name="description" content="漫才の授業の前と後で、「自分は面白い」と答えた小中学生は約22%から約67%に。笑い教育家・ピン芸人かけるが、授業の中で必ず伝える「あなたは、すでに面白い」という言葉について書きました。">
+<link rel="canonical" href="https://waraikyouiku.github.io/column-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="笑い教育">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="あなたはすでに面白い｜笑い教育コラム｜ピン芸人かける">
+<meta property="og:description" content="漫才の授業の前と後で、「自分は面白い」と答えた小中学生は約22%から約67%に。授業の中で必ず伝える言葉について。">
+<meta property="og:url" content="https://waraikyouiku.github.io/column-01.html">
+<meta property="og:image" content="https://waraikyouiku.github.io/images/waku-eeyan.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://waraikyouiku.github.io/column-01.html",
+   "headline": "あなたはすでに面白い",
+   "description": "漫才の授業の前と後で、「自分は面白い」と答えた小中学生は約22%から約67%に。笑い教育家・ピン芸人かけるが、授業の中で必ず伝える言葉について書きました。",
+   "datePublished": "2027-01-01",
+   "inLanguage": "ja",
+   "isPartOf": { "@id": "https://waraikyouiku.github.io/#website" },
+   "author": { "@id": "https://waraikyouiku.github.io/#person" },
+   "image": "https://waraikyouiku.github.io/images/waku-eeyan.jpg"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "笑い教育", "item": "https://waraikyouiku.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "あなたはすでに面白い", "item": "https://waraikyouiku.github.io/column-01.html" }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+
+/* コラム */
+.page-head .col-meta { font-size: .95rem; margin-top: .5rem; }
+.column { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.column > p { margin-bottom: .6rem; font-size: 1.05rem; line-height: 2; }
+.column h2 {
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem); margin: 2.75rem 0 1.25rem;
+  padding: .7rem 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink);
+}
+.column h2:first-child { margin-top: 0; }
+.col-graph { margin: 1.5rem 0 1.25rem; }
+.col-cta { margin-top: 2.5rem !important; padding: 1rem 1.2rem; background: #fff6d6; border-radius: .75rem; font-weight: 700; }
+.col-cta a { text-underline-offset: .3em; }
+.col-graph { padding: 1.25rem clamp(1rem, 3vw, 1.75rem); background: var(--sky); border-radius: 1.25rem; }
+.col-graph .ttl { font-weight: 900; font-size: 1.1rem; margin: 0; color: var(--ink); }
+.col-graph .ttl span { display: block; font-size: .9rem; font-weight: 700; }
+.col-graph .sum { margin: .6rem 0 1rem !important; font-weight: 700; }
+.col-graph .sum strong { font-size: 2rem; color: var(--coral); margin-left: .3rem; vertical-align: -.1em; }
+.col-graph ul { list-style: none; padding: 0 !important; margin: 0 !important; display: grid; gap: .5rem; }
+.col-graph li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) 4.2rem; align-items: center; gap: .6rem; font-size: .9rem; line-height: 1.3; }
+.col-graph .lv b { display: inline-block; width: 1.6em; font-size: 1.05rem; }
+.col-graph .bar { height: 1.4rem; background: var(--white); border-radius: .4rem; overflow: hidden; }
+.col-graph .bar i { display: block; height: 100%; background: #9fb3c2; border-radius: .4rem; }
+.col-graph .hi .bar i { background: var(--coral); }
+.col-graph .hi .pc { color: var(--coral); }
+.col-graph .pc { font-weight: 900; text-align: right; }
+.col-graph .cnote, .col-graph .src { font-size: .8rem; margin: .75rem 0 0 !important; color: #4a6276; line-height: 1.6; }
+.col-graph .cnote + .src { margin-top: .2rem !important; }
+.col-graph .lv, .col-graph .sum strong { white-space: nowrap; }
+@media (min-width: 481px) { .col-graph li { grid-template-columns: 8.6rem minmax(0, 1fr) 4.2rem; } }
+@media (max-width: 480px) { .col-graph li { grid-template-columns: 7.1rem minmax(0, 1fr) 3.2rem; gap: .4rem; font-size: .82rem; } .col-graph .lv b { width: 1.3em; } }
+.column .col-greet { margin: 0 0 2rem !important; padding: 1rem 1.2rem; background: #fff6d6; border-radius: .75rem; font-weight: 700; line-height: 2; }
+@media (max-width: 380px) { .col-graph .sum strong { display: block; margin-left: 0; line-height: 1.4; } }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <a class="logo" href="./#top">笑い教育<span>ピン芸人かける</span></a>
+  <nav aria-label="メインメニュー">
+    <a href="./#service">活動内容</a>
+    <a href="./#works">活動実績</a>
+    <a href="kansou.html">感想</a>
+    <a href="./#column">コラム</a>
+    <a href="./#about">プロフィール</a>
+    <a href="./#flow">ご依頼の流れ</a>
+    <a href="./#faq">よくある質問</a>
+  </nav>
+  <a class="button small" href="./#contact">相談する</a>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <p class="crumbs"><a href="./">笑い教育</a> ／ <a href="./#column">コラム</a></p>
+    <h1>あなたはすでに面白い</h1>
+    <p class="col-meta"><time datetime="2027-01-01">2027年1月1日</time>　文・ピン芸人かける（笑い教育家）</p>
+  </section>
+  <article class="prose column">
+    <img src="images/waku-eeyan.jpg" width="1200" height="800" alt="子どもたちの前で「ええやん」と書かれた扇子を広げて笑うピン芸人かける" style="margin-bottom:2rem">
+    <p class="col-greet">明けましておめでとうございます。<br>本年から、笑い教育のコラムをお届けします。<br>コラムともども、笑い教育をどうぞよろしくお願いいたします。</p>
+    <p>僕が笑い教育の授業の中で、必ず伝えている言葉があります。</p>
+    <p>それは「あなたは、すでに面白い」ということ。</p>
+    <p>芸人が言うと、お世辞に聞こえるかもしれません。</p>
+    <p>でも僕は、本気でそう思っています。</p>
+    <p>そう思うようになったのは、子どもたちのおかげです。</p>
+    <h2>たった15分で漫才を…</h2>
+    <p>漫才教育をはじめた頃、オンラインの中学受験塾から授業の依頼を受けました。</p>
+    <p>その頃の僕は、授業のゴールを「漫才を作ること」に置いていました。</p>
+    <p>漫才は、面白い人が作れるもの。</p>
+    <p>フォーマットがあればできるけど、自由に作らせることまではできないかなと思っていました。</p>
+    <p>3時間の授業のうち、様々なゲームをやって、いよいよ漫才作り。</p>
+    <p>なんと…みんな15分ほどで1から自由に漫才を作れてしまったのです。</p>
+    <p>感動したと同時に、事前アンケートの結果を見返して不思議に思いました。</p>
+    <p>ほとんどの子が、自分のことを面白いと思っていなかったからです。</p>
+    <p>たった今、漫才を作れちゃったのに。</p>
+    <p>そのとき、気づきました。</p>
+    <p>この子たちに足りないのは、面白さではない。</p>
+    <p>面白がる力なんだ、と。</p>
+    <p>授業後のアンケートでは、自分を面白いと答えた子が増えていました。</p>
+    <h2>面白い人より、面白がれる人</h2>
+    <p>自分を面白がる。</p>
+    <p>相方を面白がる。</p>
+    <p>世の中を面白がる。</p>
+    <p>それができれば、漫才は作れます。</p>
+    <p>その授業からです。</p>
+    <p>僕が増やしたいのが、「面白い人」から「面白がれる人」になったのは。</p>
+    <p>だからこそ何度も「あなたはすでに面白い」と伝えます。</p>
+    <p>「え、僕って面白いの？こんな自分を面白がっていいんだ！」</p>
+    <p>「え、私って面白いの？やっぱり自分を面白がってもいいの？」</p>
+    <p>これがきっかけで、授業を面白がり始め、自分を出せるようになっていきます。</p>
+    <h2>67%の子が「自分は面白い」</h2>
+    <p>それから、小学校や中学校での漫才の授業でも、前と後のアンケートを取り続けてきました。</p>
+    <p>「いまの自分ってどう？」と聞きました。</p>
+    <p>2023年度に受けてくれた小中学生の結果です。授業の前は240人、後は246人が答えてくれました。</p>
+    <figure class="col-graph before"><figcaption class="ttl">授業の前<span>「いまの自分ってどう？」</span></figcaption><p class="sum">4と5（面白い側）の合計 <strong>約22%</strong></p><ul aria-label="授業の前のアンケート「いまの自分ってどう？」の結果のグラフ（2023年度・小中学生240人）"><li class="hi"><span class="lv"><b>5</b>おもしろい</span><span class="bar"><i style="width:15.8%"></i></span><span class="pc">7.9%</span></li><li class="hi"><span class="lv"><b>4</b></span><span class="bar"><i style="width:28.4%"></i></span><span class="pc">14.2%</span></li><li class=""><span class="lv"><b>3</b>ふつう</span><span class="bar"><i style="width:95.0%"></i></span><span class="pc">47.5%</span></li><li class=""><span class="lv"><b>2</b></span><span class="bar"><i style="width:30.0%"></i></span><span class="pc">15.0%</span></li><li class=""><span class="lv"><b>1</b>おもしろくない</span><span class="bar"><i style="width:30.8%"></i></span><span class="pc">15.4%</span></li></ul><p class="src">2023年度 漫才ワークショップを受けた小中学生240人</p></figure>
+    <p>授業の前、自分を面白い側（5段階の4と5）と答えた子は、約22%でした。</p>
+    <figure class="col-graph after"><figcaption class="ttl">漫才をやったあと<span>「いまの自分ってどう？」</span></figcaption><p class="sum">4と5（面白い側）の合計 <strong>約67%</strong></p><ul aria-label="漫才をやったあとのアンケート「いまの自分ってどう？」の結果のグラフ（2023年度・小中学生246人）"><li class="hi"><span class="lv"><b>5</b>おもしろい</span><span class="bar"><i style="width:72.4%"></i></span><span class="pc">36.2%</span></li><li class="hi"><span class="lv"><b>4</b></span><span class="bar"><i style="width:62.6%"></i></span><span class="pc">31.3%</span></li><li class=""><span class="lv"><b>3</b>ふつう</span><span class="bar"><i style="width:43.0%"></i></span><span class="pc">21.5%</span></li><li class=""><span class="lv"><b>2</b></span><span class="bar"><i style="width:11.4%"></i></span><span class="pc">5.7%</span></li><li class=""><span class="lv"><b>1</b>おもしろくない</span><span class="bar"><i style="width:10.6%"></i></span><span class="pc">5.3%</span></li></ul><p class="cnote">「1 おもしろくない」と答えた子は、37人から13人に減りました。</p><p class="src">2023年度 漫才ワークショップを受けた小中学生246人</p></figure>
+    <p>漫才をやったあと、同じ質問に4と5と答えた子は、約67%になりました。</p>
+    <p>子どもたちが面白くなったわけではありません。</p>
+    <p>もともと面白かった自分に、気づいただけです。</p>
+    <h2>「それ、めっちゃええやん」</h2>
+    <p>授業中、子どもの発言に「それ、めっちゃおもろいやん。めっちゃええやん」と返すと、表情がふわっと変わります。</p>
+    <p>認めてもらえた。</p>
+    <p>何を言っても、受け止めてもらえる。</p>
+    <p>プロの芸人に、面白いと言ってもらえた。</p>
+    <p>その安心が、自信に変わっていくのがわかります。</p>
+    <p>上手なことを言う必要はありません。</p>
+    <p>何を感じたか、何に気づいたか。</p>
+    <p>言葉にならなくても、頭の中で考えてみたなら、それはもう面白がり始めています。</p>
+    <h2>面白きこの世を、もっと面白く</h2>
+    <p>これが、僕の笑い教育のミッションです。</p>
+    <p>2027年、新しい年が始まりました。</p>
+    <p>面白い自分にならなくても大丈夫。</p>
+    <p>その代わり、今日あったことを一つだけ、面白がってみませんか。</p>
+    <p>うまくいかなかったことでも、いつもの帰り道でもかまいません。</p>
+    <p>あなたは、すでに面白い。</p>
+    <p>面白がれたら、もっと面白くなります。</p>
+    <p class="col-cta"><a href="./?topic=相談して決めたい#contact">笑い教育を一緒に研究してくださる学校さまを募集しています。</a></p>
+  </article>
+</main>
+
+<footer>
+  <p>© 笑い教育</p>
+  <a href="#top">ページの先頭へ</a>
+</footer>
+</body>
+</html>
