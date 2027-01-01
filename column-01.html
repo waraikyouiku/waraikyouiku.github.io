@@ -53,7 +53,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20270101a">
 <style>
 
 /* コラム */
@@ -67,7 +67,8 @@
 .column h2:first-child { margin-top: 0; }
 .col-graph { margin: 1.5rem 0 1.25rem; }
 .col-cta { margin-top: 2.5rem !important; padding: 1rem 1.2rem; background: #fff6d6; border-radius: .75rem; font-weight: 700; }
-.col-cta a { text-underline-offset: .3em; }
+.col-cta p { margin: 0 0 .75rem; }
+.col-cta .cta-pair { margin: 0; }
 .col-graph { padding: 1.25rem clamp(1rem, 3vw, 1.75rem); background: var(--sky); border-radius: 1.25rem; }
 .col-graph .ttl { font-weight: 900; font-size: 1.1rem; margin: 0; color: var(--ink); }
 .col-graph .ttl span { display: block; font-size: .9rem; font-weight: 700; }
@@ -105,7 +106,7 @@
     <a href="./#flow">ご依頼の流れ</a>
     <a href="./#faq">よくある質問</a>
   </nav>
-  <a class="button small" href="./#contact">相談する</a>
+  <a class="button small" href="./#contact" data-cta="相談_ヘッダー">相談する</a>
 </header>
 
 <main id="main">
@@ -174,7 +175,7 @@
     <p>うまくいかなかったことでも、いつもの帰り道でもかまいません。</p>
     <p>あなたは、すでに面白い。</p>
     <p>面白がれたら、もっと面白くなります。</p>
-    <p class="col-cta"><a href="./?topic=相談して決めたい#contact">笑い教育を一緒に研究してくださる学校さまを募集しています。</a></p>
+    <div class="col-cta"><p>笑い教育を一緒に研究してくださる学校さまを募集しています。料金のわかる資料だけでも、お気軽にどうぞ。</p><p class="cta-pair"><a class="button" href="./?topic=相談して決めたい#contact" data-cta="相談_コラム">相談する</a> <a class="button light" href="./?topic=資料請求#contact" data-cta="資料請求_コラム">資料を請求する</a></p></div>
   </article>
 </main>
 
@@ -182,5 +183,6 @@
   <p>© 笑い教育</p>
   <a href="#top">ページの先頭へ</a>
 </footer>
+<script src="cta.js?v=20270101" defer></script>
 </body>
 </html>

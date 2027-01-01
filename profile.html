@@ -88,7 +88,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="style.css?v=79c4578f">
+<link rel="stylesheet" href="style.css?v=20270101a">
 <style>
 .profile-top { display: grid; grid-template-columns: 15rem 1fr; gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; margin-bottom: 2.5rem; }
 .profile-top img { max-width: 15rem; }
@@ -118,7 +118,7 @@
     <a href="./#flow">ご依頼の流れ</a>
     <a href="./#faq">よくある質問</a>
   </nav>
-  <a class="button small" href="./#contact">相談する</a>
+  <a class="button small" href="./#contact" data-cta="相談_ヘッダー">相談する</a>
 </header>
 
 <main id="main">
@@ -174,7 +174,8 @@
 
     <h2>授業・講演のご相談</h2>
     <p>学校での出前授業、先生や保護者の方への講演会、企業研修、出前寄席に伺います。「こんなことはできる？」という段階でも、お気軽にご相談ください。</p>
-    <p><a class="button" href="./?topic=相談して決めたい#contact">相談する</a> <a class="button light" href="kansou.html">授業を受けた方の声を読む</a></p>
+    <p class="cta-pair"><a class="button" href="./?topic=相談して決めたい#contact" data-cta="相談_プロフィール">相談する</a> <a class="button light" href="./?topic=資料請求#contact" data-cta="資料請求_プロフィール">資料を請求する</a></p>
+    <p><a href="kansou.html">授業を受けた方の声を読む</a></p>
 
     <h3 class="sns-title">公式SNS</h3>
     <div class="contact-links sns">
@@ -214,5 +215,6 @@
   <p>© 笑い教育</p>
   <a href="#top">ページの先頭へ</a>
 </footer>
+<script src="cta.js?v=20270101" defer></script>
 </body>
 </html>

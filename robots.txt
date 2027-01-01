@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /kenshu-annai.pdf
 
 Sitemap: https://waraikyouiku.github.io/sitemap.xml

@@ -66,7 +66,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="style.css?v=79c4578f">
+<link rel="stylesheet" href="style.css?v=20270101a">
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ移動</a>
@@ -82,7 +82,7 @@
     <a href="./#flow">ご依頼の流れ</a>
     <a href="./#faq">よくある質問</a>
   </nav>
-  <a class="button small" href="./#contact">相談する</a>
+  <a class="button small" href="./#contact" data-cta="相談_ヘッダー">相談する</a>
 </header>
 
 <main id="main">
@@ -176,7 +176,8 @@
 
     <h2>ご依頼について</h2>
     <p>費用は、内容や時間、人数、場所に応じてお見積もりします。実施日の1年前から2週間前までを目安にご連絡ください。内容が決まっていない段階でもご相談いただけます。</p>
-    <p><a class="button" href="./?topic=企業研修・コミュニケーション講座#contact">この内容で相談する</a></p>
+    <p class="cta-pair"><a class="button" href="./?topic=企業研修・コミュニケーション講座#contact" data-cta="相談_企業研修">この内容で相談する</a> <a class="button light" href="./?topic=企業研修・コミュニケーション講座,資料請求#contact" data-cta="資料請求_企業研修">研修のご案内（PDF）を受け取る</a></p>
+    <p class="cta-note">研修のご案内（A4・2ページ）は、お名前・メールアドレス・会社名を送ると、その場でダウンロードできます。</p>
   </div>
   <section class="other-lessons tint">
     <h2>ほかの授業も見る</h2>
@@ -219,5 +220,6 @@
   <p>© 笑い教育</p>
   <a href="#top">ページの先頭へ</a>
 </footer>
+<script src="cta.js?v=20270101" defer></script>
 </body>
 </html>
